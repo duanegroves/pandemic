@@ -11,7 +11,7 @@ COPY web/ ./
 RUN npm run build
 
 # ---- Stage 2: Python server ------------------------------------------------------------------
-FROM python:3.12-slim AS app
+FROM python:3.15-slim AS app
 # uv, pinned, from its official image. Dependencies come from uv.lock, so images are reproducible.
 COPY --from=ghcr.io/astral-sh/uv:0.13.10 /uv /usr/local/bin/uv
 ENV PYTHONDONTWRITEBYTECODE=1 \
