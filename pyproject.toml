@@ -24,7 +24,7 @@ dev = [
     "pytest",
     "ruff",
     "mypy",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
 ]
 # The server and ai extras are installed with `uv sync --all-extras` (used by CI and CLAUDE.md).
 
