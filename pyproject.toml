@@ -16,7 +16,7 @@ server = [
 ai = [
     "gymnasium>=1.4.0",
     "numpy>=2.4.6",
-    "pettingzoo>=1.27.0",
+    "pettingzoo>=1.28.0",
 ]
 
 [dependency-groups]
