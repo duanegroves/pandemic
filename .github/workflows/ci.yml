@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
       - name: Python lint, types and tests
@@ -150,7 +150,7 @@ jobs:
           npm run build
 
       # pywrangler needs uv >= 0.13.4.
-      - uses: astral-sh/setup-uv@v10.4.0
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           version: ">=0.13.4"
           enable-cache: true
